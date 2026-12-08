@@ -1,0 +1,27 @@
+# Limites de altura em blocos para cada raça.
+# A altura é armazenada em incrementos de 0.01 bloco.
+races:
+  human:
+    min: 1.5
+    max: 2.1
+    default: 1.8
+  elf:
+    min: 1.6
+    max: 2.2
+    default: 1.9
+  dwarf:
+    min: 1.1
+    max: 1.5
+    default: 1.3
+  orc:
+    min: 1.8
+    max: 2.5
+    default: 2.1
+  tiefling:
+    min: 1.5
+    max: 2.1
+    default: 1.8
+  merfolk:
+    min: 1.4
+    max: 2.0
+    default: 1.7

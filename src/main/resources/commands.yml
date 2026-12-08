@@ -1,0 +1,19 @@
+# Comandos executados somente depois que o personagem for persistido e confirmado.
+# Placeholders: {player}, {uuid}, {name}, {race} e {height}.
+# A lista player executa com as permissoes do jogador.
+# A lista console executa como console.
+
+create:
+  player: []
+  console: []
+
+edit:
+  player: []
+  console: []
+
+# Exemplo:
+# create:
+#   player:
+#     - "meu-comando {name}"
+#   console:
+#     - "lp user {player} parent add aventureiro"

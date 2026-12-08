@@ -1,0 +1,11 @@
+# Exportação administrativa: /kracter resourcepack export
+namespace: karacter
+required-for-canvas: false
+fallback-renderer: DIALOG
+manifest: resource-pack/glyphs.yml
+export:
+  directory: resource-pack
+# Diretórios externos somente são lidos; nenhum arquivo de outro plugin é sobrescrito.
+external-packs: []
+textures: []
+glyphs: []

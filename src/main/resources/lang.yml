@@ -1,0 +1,88 @@
+# Textos de todas as GUIs e HUDs do Character Creator.
+# Cores podem ser usadas nos itens com o formato legado do Minecraft, por exemplo: &a.
+
+stages:
+  race: "Raça"
+  height: "Altura"
+  attributes: "Atributos"
+  equipment: "Equipamentos iniciais"
+  individualities: "Individualidades"
+  identity: "Identidade e confirmação"
+
+hud:
+  title: "✦ CRIAÇÃO DE PERSONAGEM ✦"
+  select: "W/S selecionar etapa"
+  open: "Espaço abrir/confirmar"
+  separator: "§8§m----------------"
+  separator-long: "§8§m-----------------"
+  scoreboard-title: "Criação de Personagem"
+  hologram-controls: "W/S selecionar  •  Espaço abrir"
+
+gui:
+  height:
+    title: "Altura"
+  race:
+    title: "Raça"
+
+  attributes:
+    title: "Atributos"
+    header: "&bDistribuição de atributos"
+    header-lore:
+      - "&7Clique esquerdo: &a+1"
+      - "&7Clique direito: &c-1"
+      - "&7Shift: altera 5 pontos"
+      - "&fUsados: &e{used}&7/&e{total}"
+    value: "&7Valor: &e{value}"
+    limit: "&7Limite: {limit}"
+    no-limit: "&7Sem limite individual"
+    controls: "&aEsquerdo +1 &7| &cDireito -1"
+    clear: "&cLimpar pontos"
+    clear-lore: "&7Zera a distribuição atual"
+    back: "&cVoltar"
+    back-lore: "&7Retorna à etapa anterior"
+    continue: "&aConfirmar"
+    continue-lore: "&7Confirma a distribuição"
+    previous: "&ePágina anterior"
+    next: "&ePróxima página"
+    too-many: "Você não pode distribuir mais pontos aqui."
+    exact-points: "Distribua exatamente {points} pontos."
+    unavailable: "Atributo não disponível: {id}"
+    exceeded: "O atributo {id} excede o limite permitido."
+
+  equipment:
+    title: "Equipamentos iniciais"
+    header: "&bEquipamentos iniciais"
+    header-lore:
+      - "&7Escolha os itens que receberá"
+      - "&7quando confirmar o personagem."
+      - "&fSelecionados: &e{selected}"
+    selected: "&aSelecionado"
+    select: "&7Clique para selecionar"
+    material: "&8Material: {id}"
+    clear: "&cLimpar seleção"
+    back: "&cVoltar"
+    back-lore: "&7Retorna aos atributos"
+    continue: "&aConfirmar"
+    continue-lore: "&7Confirma os equipamentos"
+    previous: "&ePágina anterior"
+    next: "&ePróxima página"
+
+  individualities:
+    title: "Individualidades"
+    selected: "&aSelecionada - clique para remover"
+    select: "&eClique para selecionar"
+    disabled: "&cDesabilitada"
+    blocked: "&cBloqueada: {reason}"
+    mmocore-effects: "&7Efeitos MMOCore: {amount}"
+    back: "&cVoltar"
+    back-lore: "&7Retorna à etapa anterior"
+    continue: "&aConfirmar"
+    continue-lore: "&7Selecionadas: &f{selected}&7/&f{maximum}"
+    previous: "&ePágina anterior"
+    next: "&ePróxima página"
+
+  identity:
+    item-name: "Nome"
+    item-lore: "&7Digite o nome no campo acima e clique no resultado para confirmar."
+    invalid-name: "Nome inválido: use de {min} a {max} caracteres."
+    open-failed: "Não foi possível abrir a bigorna."

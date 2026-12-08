@@ -1,0 +1,185 @@
+# Kracter UI Engine
+#
+# This file controls presentation only. The existing race, attribute,
+# equipment, individuality and identity files remain the source of truth.
+# If a stage is omitted, Kracter uses its legacy implementation.
+
+stages:
+  race:
+    interface:
+      type: CANVAS
+      layout: GRID
+      animation: NONE
+      pagination: false
+      dialog:
+        width: 420
+        columns: 2
+        button-width: 150
+        canvas: DEFAULT
+      canvas:
+        id: race-selection
+        width: 320
+        height: 180
+        strategy: DYNAMIC
+        fallback-renderer: DIALOG
+
+  height:
+    interface:
+      type: HOLOGRAM
+      layout: VERTICAL
+      animation: SLIDE
+      show-preview: true
+      pagination: true
+      controls:
+        previous: W
+        next: S
+        confirm: SPACE
+      hologram:
+        position:
+          anchor: CAMERA
+          offset-x: 0.25
+          offset-y: 0
+          offset-z: 1
+        carousel:
+          visible-items: 1
+          spacing: 7
+          selected-scale: 0.8
+          unselected-scale: 0.75
+        selected:
+          color: "#55FFFF"
+        unselected:
+          color: "#AAAAAA"
+        animation:
+          duration-ticks: 8
+
+  attributes:
+    interface:
+      type: CANVAS
+      layout: GRID
+      animation: NONE
+      pagination: true
+      dialog:
+        width: 420
+        columns: 2
+        button-width: 150
+        canvas: ATTRIBUTE_SLIDE
+      canvas:
+        id: attribute-distribution
+        width: 320
+        height: 180
+        strategy: DYNAMIC
+        fallback-renderer: DIALOG
+      attribute-ui:
+        rows: 6
+        show-remaining-points: true
+        show-preview: true
+        show-progress-bars: true
+        progress:
+          character: "|"
+          length: 10
+        controls:
+          shift-multiplier: 5
+        presets:
+          enabled: false
+          options: {}
+        progressive-costs:
+          enabled: false
+          ranges: []
+      components:
+        points-counter:
+          type: TEXT
+          slot: 45
+          text: "Pontos restantes: {remaining_points}"
+        strength-progress:
+          type: PROGRESS_BAR
+          slot: 10
+          source: "attribute.strength"
+          max-source: "attribute-limit.strength"
+          max: 10
+        confirm-button:
+          type: BUTTON
+          slot: 49
+          material: EMERALD
+          text: "&aConfirmar"
+          action: CONFIRM
+
+  equipment:
+    interface:
+      type: INVENTORY
+      layout: GRID
+      animation: NONE
+      pagination: true
+
+  individualities:
+    interface:
+      type: DIALOG
+      layout: GRID
+      animation: FADE
+      pagination: true
+      dialog:
+        width: 420
+        columns: 2
+        button-width: 150
+        canvas: DEFAULT
+      canvas:
+        id: individuality-selection
+        width: 320
+        height: 180
+        strategy: DYNAMIC
+        fallback-renderer: DIALOG
+
+  identity:
+    interface:
+      type: ANVIL
+      layout: GRID
+      animation: NONE
+
+# The race stage uses Minecraft's native dialog. Equipment demonstrates the
+# native TextDisplay interface used by the UI Engine.
+#
+# race:
+#   interface:
+#     type: HOLOGRAM
+#     layout: CAROUSEL
+#     animation: CAROUSEL
+#     show-preview: true
+#     controls:
+#       previous: W
+#       next: S
+#       confirm: SPACE
+#     hologram:
+#       position:
+#         anchor: CAMERA
+#         offset-x: 1.8
+#         offset-y: 0.4
+#         offset-z: 2.5
+#       carousel:
+#         visible-items: 3
+#         spacing: 0.8
+#         selected-scale: 1.2
+#         unselected-scale: 0.75
+#       selected:
+#         color: "#55FFFF"
+#       unselected:
+#         color: "#AAAAAA"
+#       animation:
+#         duration-ticks: 8
+
+# The root form can be used to share attribute UI settings with the
+# attributes stage when it does not declare its own attribute-ui section.
+attribute-ui:
+  rows: 6
+  show-remaining-points: true
+  show-preview: true
+  show-progress-bars: true
+  progress:
+    character: "|"
+    length: 10
+  controls:
+    shift-multiplier: 5
+  presets:
+    enabled: false
+    options: {}
+  progressive-costs:
+    enabled: false
+    ranges: []

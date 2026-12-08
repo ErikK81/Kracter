@@ -1,0 +1,53 @@
+# Temas são somente apresentação. Cores não alteram controles nativos que o cliente não personaliza.
+themes:
+  default:
+    colors:
+      primary: "#C7A66A"
+      secondary: "#766347"
+      background: "#1C1915"
+      text: "#E8E0D1"
+      positive: "#79B66D"
+      negative: "#C45C5C"
+    spacing:
+      padding: 8
+      gap: 4
+  medieval:
+    colors:
+      primary: "#C7A66A"
+      secondary: "#766347"
+      background: "#1C1915"
+      text: "#E8E0D1"
+      positive: "#79B66D"
+      negative: "#C45C5C"
+    textures:
+      panel: "karacter:gui/panels/stone"
+      background: "karacter:gui/backgrounds/medieval"
+    spacing:
+      padding: 8
+      gap: 4
+  dark-fantasy:
+    colors:
+      primary: "#B96BFF"
+      secondary: "#4B3767"
+      background: "#100D16"
+      text: "#E7DFF0"
+      positive: "#71D39A"
+      negative: "#E05E74"
+    textures:
+      panel: "karacter:gui/panels/obsidian"
+    spacing:
+      padding: 10
+      gap: 5
+  oriental:
+    colors:
+      primary: "#D9A441"
+      secondary: "#8D2F35"
+      background: "#241715"
+      text: "#F1E4C8"
+      positive: "#7FBF80"
+      negative: "#C85D4D"
+    textures:
+      panel: "karacter:gui/panels/lacquer"
+    spacing:
+      padding: 8
+      gap: 4

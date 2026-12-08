@@ -1,0 +1,6 @@
+# Configuracao da etapa 5: identidade.
+name:
+  min-length: 3
+  max-length: 24
+  # Permite letras, numeros, sublinhado, espacos e hifen.
+  allowed-pattern: '[\p{L}\p{N}_ -]+'

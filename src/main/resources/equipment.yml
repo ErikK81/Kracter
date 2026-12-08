@@ -1,0 +1,19 @@
+# Configuracao da etapa 3: equipamentos iniciais.
+# Use nomes de materiais validos da API Bukkit/Paper.
+# O administrador pode salvar um ItemStack completo com:
+# /kracter equipment add <id>
+# segurando o item na mao principal.
+#
+# Tambem e possivel declarar provedores externos:
+# items:
+#   espada_mmo:
+#     provider: MMOITEMS
+#     type: SWORD
+#     id: CUTLASS
+#   item_adder:
+#     provider: ITEMSADDER
+#     id: namespace:item
+items:
+  - WOODEN_SWORD
+  - BREAD
+  - TORCH

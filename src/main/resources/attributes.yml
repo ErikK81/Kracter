@@ -1,0 +1,13 @@
+# Configuracao da etapa 2: distribuicao de atributos.
+# Os IDs devem corresponder aos atributos usados pelo MMOCore.
+attributes:
+  - strength
+  - agility
+  - intelligence
+  - vitality
+
+# Total de pontos que o jogador deve distribuir.
+points: 0
+
+# Limite individual por atributo. Deixe vazio para usar o total de pontos.
+limits: {}

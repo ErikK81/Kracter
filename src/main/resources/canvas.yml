@@ -1,0 +1,92 @@
+# Canvas definitions are compiled into native Dialog text bodies.
+# Texture layers can use a registered bitmap-font glyph through `font` + `glyph`.
+# If the resource pack is not loaded, `fallback` is rendered instead.
+
+canvases:
+  race-selection:
+    width: 320
+    height: 180
+    strategy: DYNAMIC
+    theme: default
+    layout:
+      type: ABSOLUTE
+      padding: 8
+    layers:
+      - id: panel
+        type: PANEL
+        x: 0
+        y: 0
+        width: 304
+        color: "#2B2535"
+        character: "·"
+      - id: title
+        type: TEXT
+        x: 12
+        y: 10
+        text: "<gold>Escolha sua raça"
+      - id: selected-race
+        type: TEXT
+        x: 12
+        y: 34
+        text: "<gray>Selecionada: <white>%karacter_selected_race%"
+      - id: help
+        type: TEXT
+        x: 12
+        y: 58
+        text: "<gray>Selecione uma opção abaixo para continuar."
+
+  attribute-distribution:
+    width: 320
+    height: 180
+    strategy: DYNAMIC
+    theme: default
+    layout:
+      type: ABSOLUTE
+      padding: 8
+    layers:
+      - id: title
+        type: TEXT
+        x: 12
+        y: 8
+        text: "<gold>Atributos do personagem"
+      - id: points
+        type: TEXT
+        x: 12
+        y: 30
+        text: "<gray>Pontos disponíveis: <white>%karacter_available_points%"
+      - id: selected-attribute
+        type: STAT
+        x: 12
+        y: 54
+        text: "<aqua>Atributo"
+        source: attribute.selected
+      - id: attributes
+        type: REPEAT
+        x: 12
+        y: 78
+        text: "<gray>{id}: <white>{value}"
+        source: attributes
+
+  individuality-selection:
+    template: race-selection
+    width: 320
+    height: 180
+    strategy: DYNAMIC
+    theme: dark-fantasy
+    layers:
+      - id: title
+        type: TEXT
+        x: 12
+        y: 8
+        text: "<light_purple>Individualidades"
+      - id: counter
+        type: TEXT
+        x: 12
+        y: 30
+        text: "<gray>Selecionadas: <white>%karacter_selected_individualities%"
+      - id: options
+        type: REPEAT
+        x: 12
+        y: 54
+        text: "<gray>{id}: <white>{value}"
+        source: attributes

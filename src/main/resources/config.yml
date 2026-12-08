@@ -1,0 +1,34 @@
+camera:
+  # Blocks from the character's focus point. Must be greater than zero.
+  distance: 4
+  # Degrees around the character. 22.5 gives a frontal, slightly lateral view.
+  initial-yaw: 12
+  # Degrees of initial vertical orbit. Positive values look down toward the focus.
+  initial-pitch: 0.0
+  # Interpolation factor per tick, from 0.01 (slow) to 1.0 (instant).
+  smoothing: 0.15
+  # Camera height relative to focus-height, in blocks.
+  min-height: -0.8
+  max-height: 2.8
+  # Height of the point the camera looks at, relative to the player's feet.
+  focus-height: 0
+
+creation:
+  freeze-player: true
+  hide-other-players: true
+  restore-location: true
+  # Personagens adicionais usam slots nomeados: /kracter create aventureiro
+  # O slot antigo continua sendo "default" para compatibilidade.
+  # Atributos exibidos na GUI. Os IDs devem corresponder aos atributos usados pelo MMOCore.
+  # Total points that must be distributed in the attribute GUI.
+  # Materiais disponíveis na etapa de equipamentos iniciais.
+
+interface:
+  sounds: true
+  # Painel principal: scoreboard ou hologram.
+  navigation: hologram
+  hologram:
+    # Posicoes validas: top, left ou right.
+    position: right
+    # Distancia lateral do holograma em blocos quando position for left/right.
+    side-distance: 3

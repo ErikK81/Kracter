@@ -1,0 +1,20 @@
+name: Kracter
+version: '${version}'
+main: me.erikk.kracter.Kracter
+api-version: '1.21'
+softdepend: [MMOCore, LuckPerms, MMOItems, ItemsAdder, PlaceholderAPI]
+
+commands:
+  character:
+    description: Opens the cinematic character creator.
+    usage: /kracter <create [slot]|edit [slot] [stage]|select <slot>|gui|canvas|resourcepack|admin <create|edit|delete|get> <player> <slot> [stage]|equipment|delete [slot]|exit|reload|get <player> [slot]>
+    aliases: [char, kracter, kcaracter]
+    permission: kracter.character
+
+permissions:
+  kracter.character:
+    description: Allows using the character creator.
+    default: true
+  kracter.admin:
+    description: Allows administration and reloading of the character creator.
+    default: op

@@ -1,0 +1,154 @@
+gui:
+  title: "&8Individualidades"
+  size: 54
+
+selection:
+  min: 0
+  max: 3
+
+# Add as many entries as necessary. Slots are relative to a page; -1 uses the first free slot.
+individualities:
+  brave:
+    enabled: true
+    name: "&cCorajoso"
+    material: IRON_SWORD
+    slot: 10
+    description:
+      - "&7Você encara perigos sem hesitar."
+      - "&7Exemplo de individualidade configurável."
+    requirements:
+      races: []
+      permissions: []
+      groups: []
+    incompatible-with: [cautious]
+    effects:
+      mmocore:
+        attributes:
+          strength: 1
+      luckperms:
+        permissions: [character.individuality.brave]
+        groups: []
+
+  cautious:
+    enabled: true
+    name: "&bCauteloso"
+    material: SHIELD
+    slot: 12
+    description:
+      - "&7Você prefere observar antes de agir."
+    requirements:
+      races: []
+      permissions: []
+      groups: []
+    incompatible-with: [brave]
+    effects:
+      mmocore:
+        attributes: {}
+      luckperms:
+        permissions: [character.individuality.cautious]
+        groups: []
+
+  swift:
+    enabled: true
+    name: "&eVeloz"
+    material: FEATHER
+    slot: 14
+    description:
+      - "&7Você reage rapidamente a qualquer ameaça."
+      - "&7Aumenta sua agilidade inicial."
+    requirements:
+      races: []
+      permissions: []
+      groups: []
+    incompatible-with: [iron-will]
+    effects:
+      mmocore:
+        attributes:
+          agility: 1
+      luckperms:
+        permissions: [character.individuality.swift]
+        groups: []
+
+  scholar:
+    enabled: true
+    name: "&dErudito"
+    material: BOOK
+    slot: 16
+    description:
+      - "&7Você estudou mapas, histórias e rituais."
+      - "&7Aumenta sua inteligência inicial."
+    requirements:
+      races: [elf, human, tiefling]
+      permissions: []
+      groups: []
+    incompatible-with: [survivor]
+    effects:
+      mmocore:
+        attributes:
+          intelligence: 1
+      luckperms:
+        permissions: [character.individuality.scholar]
+        groups: []
+
+  survivor:
+    enabled: true
+    name: "&6Sobrevivente"
+    material: CAMPFIRE
+    slot: 28
+    description:
+      - "&7Você aprendeu a viver longe das cidades."
+      - "&7Aumenta sua vitalidade inicial."
+    requirements:
+      races: [dwarf, orc, merfolk]
+      permissions: []
+      groups: []
+    incompatible-with: [scholar]
+    effects:
+      mmocore:
+        attributes:
+          vitality: 1
+      luckperms:
+        permissions: [character.individuality.survivor]
+        groups: []
+
+  arcane:
+    enabled: true
+    name: "&5Afinidade Arcana"
+    material: AMETHYST_SHARD
+    slot: 30
+    description:
+      - "&7Uma ligação natural com forças sobrenaturais."
+      - "&7Disponível apenas para elfos e tieflings."
+    requirements:
+      races: [elf, tiefling]
+      permissions: []
+      groups: []
+    incompatible-with: [brave]
+    effects:
+      mmocore:
+        attributes:
+          intelligence: 2
+      luckperms:
+        permissions: [character.individuality.arcane]
+        groups: []
+
+  iron-will:
+    enabled: true
+    name: "&7Vontade de Ferro"
+    material: IRON_BLOCK
+    slot: 32
+    description:
+      - "&7Sua determinação supera dor e medo."
+      - "&7Aumenta sua força inicial."
+    requirements:
+      races: [dwarf, orc, human]
+      permissions: []
+      groups: []
+    incompatible-with: [swift]
+    effects:
+      mmocore:
+        attributes:
+          strength: 2
+      luckperms:
+        permissions: [character.individuality.iron-will]
+        groups: []

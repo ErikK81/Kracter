@@ -1,0 +1,8 @@
+# Configuracao da etapa de raca.
+races:
+  - human
+  - elf
+  - dwarf
+  - orc
+  - tiefling
+  - merfolk
